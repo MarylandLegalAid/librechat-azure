@@ -302,7 +302,7 @@ services:
   # the trust boundary; both images support an optional shared-secret header
   # that is deliberately left unset. See docs/modules/mcp-servers.md.
   legalserver-mcp:
-    image: ghcr.io/marylandlegalaid/legalserver-mcp:v3.1.1@sha256:6014a019eac45e60a7c8640a6188c38650f289a7934b4419fac04ffec829ffd1
+    image: ghcr.io/marylandlegalaid/legalserver-mcp:v3.1.2@sha256:d1b7906387a4b689962ae38468c9889ab52bd56131bf89befcee3a5397c3eb0b
     container_name: legalserver-mcp
     profiles: ["mcp-legalserver"]
     restart: unless-stopped
